@@ -70,6 +70,9 @@ def find_config_file() -> Path:
 
 
 def fetch_config_from_yaml(cfg_path: Path = None) -> YAML:
+# from typing import Optional
+# def fetch_config_from_yaml(cfg_path: Optional[Path] = None) -> YAML:
+
     """Parse YAML containing the package configuration."""
 
     if not cfg_path:
